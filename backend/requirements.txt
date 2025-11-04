@@ -1,0 +1,38 @@
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+
+# Authentication & Security
+PyJWT==2.8.0
+bcrypt==4.1.2
+
+# Database
+psycopg2-binary==2.9.9
+
+# Data Validation
+pydantic==2.5.3
+
+# RAG Pipeline
+llama-index==0.10.0
+llama-parse==0.4.0
+openai==1.6.1
+faiss-cpu==1.7.4
+
+# Document Processing
+pypdf==3.17.4
+python-docx==1.1.0
+
+# Rate Limiting
+Flask-Limiter==3.5.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
+
+# Development
+pytest==7.4.3
+pytest-cov==4.1.0
+flake8==7.0.0
+isort==5.13.2
